@@ -100,7 +100,8 @@ function Shell() {
       />
       <header className="sticky top-0 z-10 border-b bg-background/95 px-4 py-3 backdrop-blur no-print">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h1 className="text-lg font-semibold leading-snug sm:text-xl">
+          <h1 className="flex items-center gap-3 text-lg font-semibold leading-snug sm:text-xl">
+            <img src={`${import.meta.env.BASE_URL}icon-192.png`} width={44} height={44} alt="" className="shrink-0 rounded-[10px]" />
             Расчет стоимости строительства газопровода по НЦС 81-02-15
           </h1>
           <input
